@@ -1,0 +1,333 @@
+ESP-RO�ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1738
+load:0x403cc710,len:0xb9c
+load:0x403ce710,len:0x2e4c
+entry 0x403cc71a
+[0;32mI (30) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Sep 29 2025 18:46:09[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (39) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (48) boot: Enabling RNG early entropy source...[0m
+[0;32mI (53) boot: Partition Table:[0m
+[0;32mI (57) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (64) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (72) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (79) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (87) boot: End of partition table[0m
+[0;32mI (91) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=08fdch ( 36828) map[0m
+[0;32mI (105) esp_image: segment 1: paddr=00019004 vaddr=3fc8b600 size=0138ch (  5004) load[0m
+[0;32mI (109) esp_image: segment 2: paddr=0001a398 vaddr=40380000 size=05c80h ( 23680) load[0m
+[0;32mI (121) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=16b78h ( 93048) map[0m
+[0;32mI (139) esp_image: segment 4: paddr=00036ba0 vaddr=40385c80 size=05840h ( 22592) load[0m
+[0;32mI (147) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (147) boot: Disabling RNG early entropy source...[0m
+[0;32mI (159) cpu_start: Unicore app[0m
+[0;32mI (168) cpu_start: Pro cpu start user code[0m
+[0;32mI (168) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (168) app_init: Application information:[0m
+[0;32mI (171) app_init: Project name:     freertos_demo[0m
+[0;32mI (176) app_init: App version:      1[0m
+[0;32mI (181) app_init: Compile time:     Sep 29 2025 18:45:47[0m
+[0;32mI (187) app_init: ELF file SHA256:  9baa75cb9...[0m
+[0;32mI (192) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (197) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (202) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (207) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (212) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (219) heap_init: At 3FC8D840 len 000327C0 (201 KiB): RAM[0m
+[0;32mI (225) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (232) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (239) heap_init: At 50000200 len 00001DE8 (7 KiB): RTCRAM[0m
+[0;32mI (246) spi_flash: detected chip: generic[0m
+[0;32mI (250) spi_flash: flash io: dio[0m
+[0;33mW (254) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (267) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (274) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (281) main_task: Started on CPU0[0m
+[0;32mI (291) main_task: Calling app_main()[0m
+[0;32mI (291) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[Temp: 30.2 °C | Hum: 87.9 %] ✅ Bình thường.
+[0;32mI (321) gpio: GPIO[3]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[Monitor] System running...
+⏱ Uptime: 1 seconds
+🚀 Temperature Alert System with DHT22 started!
+[0;32mI (331) main_task: Returned from app_main()[0m
+⏱ Uptime: 2 seconds
+[Temp: 30.2 °C | Hum: 87.9 %] ✅ Bình thường.
+⏱ Uptime: 3 seconds
+[Monitor] System running...
+⏱ Uptime: 4 seconds
+[Temp: 30.2 °C | Hum: 87.9 %] ✅ Bình thường.
+⏱ Uptime: 5 seconds
+⏱ Uptime: 6 seconds
+[Monitor] System running...
+[Temp: 30.2 °C | Hum: 87.9 %] ✅ Bình thường.
+⏱ Uptime: 7 seconds
+⏱ Uptime: 8 seconds
+[Temp: 30.2 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 9 seconds
+[Monitor] System running...
+⏱ Uptime: 10 seconds
+[Temp: 30.2 °C | Hum: 87.9 %] ✅ Bình thường.
+⏱ Uptime: 11 seconds
+⏱ Uptime: 12 seconds
+[Monitor] System running...
+[Temp: 30.2 °C | Hum: 87.9 %] ✅ Bình thường.
+⏱ Uptime: 13 seconds
+⏱ Uptime: 14 seconds
+[Temp: 30.2 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 15 seconds
+[Monitor] System running...
+⏱ Uptime: 16 seconds
+[Temp: 30.2 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 17 seconds
+⏱ Uptime: 18 seconds
+[Monitor] System running...
+[Temp: 30.2 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 19 seconds
+⏱ Uptime: 20 seconds
+[Temp: 30.2 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 21 seconds
+[Monitor] System running...
+⏱ Uptime: 22 seconds
+[Temp: 30.2 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 23 seconds
+⏱ Uptime: 24 seconds
+[Monitor] System running...
+[Temp: 30.2 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 25 seconds
+⏱ Uptime: 26 seconds
+[Temp: 30.2 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 27 seconds
+[Monitor] System running...
+⏱ Uptime: 28 seconds
+[Temp: 30.2 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 29 seconds
+⏱ Uptime: 30 seconds
+[Monitor] System running...
+[Temp: 30.2 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 31 seconds
+⏱ Uptime: 32 seconds
+[Temp: 30.2 °C | Hum: 87.7 %] ✅ Bình thường.
+⏱ Uptime: 33 seconds
+[Monitor] System running...
+⏱ Uptime: 34 seconds
+[Temp: 30.3 °C | Hum: 87.7 %] ✅ Bình thường.
+⏱ Uptime: 35 seconds
+⏱ Uptime: 36 seconds
+[Monitor] System running...
+[Temp: 30.3 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 37 seconds
+⏱ Uptime: 38 seconds
+[Temp: 30.3 °C | Hum: 87.8 %] ✅ Bình thường.
+⏱ Uptime: 39 seconds
+[Monitor] System running...
+⏱ Uptime: 40 seconds
+[Temp: 33.7 °C | Hum: 98.9 %] ✅ Bình thường.
+⏱ Uptime: 41 seconds
+⏱ Uptime: 42 seconds
+[Monitor] System running...
+[Temp: 35.0 °C | Hum: 99.9 %] ✅ Bình thường.
+⏱ Uptime: 43 seconds
+⏱ Uptime: 44 seconds
+[Temp: 36.1 °C | Hum: 95.3 %] ✅ Bình thường.
+⏱ Uptime: 45 seconds
+[Monitor] System running...
+⏱ Uptime: 46 seconds
+[Temp: 36.5 °C | Hum: 94.0 %] ✅ Bình thường.
+⏱ Uptime: 47 seconds
+⏱ Uptime: 48 seconds
+[Monitor] System running...
+[Temp: 37.5 °C | Hum: 92.6 %] ✅ Bình thường.
+⏱ Uptime: 49 seconds
+⏱ Uptime: 50 seconds
+[Temp: 38.1 °C | Hum: 89.5 %] ✅ Bình thường.
+⏱ Uptime: 51 seconds
+[Monitor] System running...
+⏱ Uptime: 52 seconds
+[Temp: 38.9 °C | Hum: 85.2 %] ✅ Bình thường.
+⏱ Uptime: 53 seconds
+⏱ Uptime: 54 seconds
+[Monitor] System running...
+[Temp: 39.4 °C | Hum: 81.8 %] ✅ Bình thường.
+⏱ Uptime: 55 seconds
+⏱ Uptime: 56 seconds
+[Temp: 40.1 °C | Hum: 79.6 %] ✅ Bình thường.
+⏱ Uptime: 57 seconds
+[Monitor] System running...
+⏱ Uptime: 58 seconds
+[Temp: 40.9 °C | Hum: 77.8 %] ✅ Bình thường.
+⏱ Uptime: 59 seconds
+⏱ Uptime: 60 seconds
+[Monitor] System running...
+[Temp: 41.8 °C | Hum: 73.2 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 61 seconds
+⏱ Uptime: 62 seconds
+[Temp: 42.2 °C | Hum: 70.3 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 63 seconds
+[Monitor] System running...
+⏱ Uptime: 64 seconds
+[Temp: 42.4 °C | Hum: 66.6 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 65 seconds
+⏱ Uptime: 66 seconds
+[Monitor] System running...
+[Temp: 42.5 °C | Hum: 64.7 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 67 seconds
+⏱ Uptime: 68 seconds
+[Temp: 42.4 °C | Hum: 62.4 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 69 seconds
+[Monitor] System running...
+⏱ Uptime: 70 seconds
+[Temp: 42.4 °C | Hum: 61.2 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 71 seconds
+⏱ Uptime: 72 seconds
+[Monitor] System running...
+[Temp: 42.1 °C | Hum: 60.0 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 73 seconds
+⏱ Uptime: 74 seconds
+[Temp: 42.0 °C | Hum: 59.4 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 75 seconds
+[Monitor] System running...
+⏱ Uptime: 76 seconds
+[Temp: 41.7 °C | Hum: 58.8 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 77 seconds
+⏱ Uptime: 78 seconds
+[Monitor] System running...
+[Temp: 41.6 °C | Hum: 58.5 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 79 seconds
+⏱ Uptime: 80 seconds
+[Temp: 41.3 °C | Hum: 58.3 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 81 seconds
+[Monitor] System running...
+⏱ Uptime: 82 seconds
+[Temp: 41.1 °C | Hum: 58.3 %] 🔥 DANGER: Nhiệt độ cao!
+⏱ Uptime: 83 seconds
+⏱ Uptime: 84 seconds
+[Monitor] System running...
+[Temp: 40.8 °C | Hum: 58.3 %] ✅ Bình thường.
+⏱ Uptime: 85 seconds
+⏱ Uptime: 86 seconds
+[Temp: 40.6 °C | Hum: 58.4 %] ✅ Bình thường.
+⏱ Uptime: 87 seconds
+[Monitor] System running...
+⏱ Uptime: 88 seconds
+[Temp: 40.3 °C | Hum: 58.6 %] ✅ Bình thường.
+⏱ Uptime: 89 seconds
+⏱ Uptime: 90 seconds
+[Monitor] System running...
+[Temp: 40.1 °C | Hum: 58.7 %] ✅ Bình thường.
+⏱ Uptime: 91 seconds
+⏱ Uptime: 92 seconds
+[Temp: 39.8 °C | Hum: 59.0 %] ✅ Bình thường.
+⏱ Uptime: 93 seconds
+[Monitor] System running...
+⏱ Uptime: 94 seconds
+[Temp: 39.7 °C | Hum: 59.2 %] ✅ Bình thường.
+⏱ Uptime: 95 seconds
+⏱ Uptime: 96 seconds
+[Monitor] System running...
+[Temp: 39.4 °C | Hum: 59.6 %] ✅ Bình thường.
+⏱ Uptime: 97 seconds
+⏱ Uptime: 98 seconds
+[Temp: 39.2 °C | Hum: 59.8 %] ✅ Bình thường.
+⏱ Uptime: 99 seconds
+[Monitor] System running...
+⏱ Uptime: 100 seconds
+[Temp: 38.9 °C | Hum: 60.2 %] ✅ Bình thường.
+⏱ Uptime: 101 seconds
+[Monitor] System running...
+⏱ Uptime: 102 seconds
+[Temp: 38.8 °C | Hum: 60.5 %] ✅ Bình thường.
+⏱ Uptime: 103 seconds
+⏱ Uptime: 104 seconds
+[Monitor] System running...
+[Temp: 38.5 °C | Hum: 61.0 %] ✅ Bình thường.
+⏱ Uptime: 105 seconds
+⏱ Uptime: 106 seconds
+[Temp: 38.3 °C | Hum: 61.3 %] ✅ Bình thường.
+⏱ Uptime: 107 seconds
+[Monitor] System running...
+⏱ Uptime: 108 seconds
+[Temp: 38.1 °C | Hum: 61.8 %] ✅ Bình thường.
+⏱ Uptime: 109 seconds
+⏱ Uptime: 110 seconds
+[Monitor] System running...
+[Temp: 37.9 °C | Hum: 62.0 %] ✅ Bình thường.
+⏱ Uptime: 111 seconds
+⏱ Uptime: 112 seconds
+[Temp: 37.7 °C | Hum: 62.5 %] ✅ Bình thường.
+⏱ Uptime: 113 seconds
+[Monitor] System running...
+⏱ Uptime: 114 seconds
+[Temp: 37.6 °C | Hum: 62.8 %] ✅ Bình thường.
+⏱ Uptime: 115 seconds
+⏱ Uptime: 116 seconds
+[Monitor] System running...
+[Temp: 37.4 °C | Hum: 63.2 %] ✅ Bình thường.
+⏱ Uptime: 117 seconds
+⏱ Uptime: 118 seconds
+[Temp: 37.2 °C | Hum: 63.5 %] ✅ Bình thường.
+⏱ Uptime: 119 seconds
+[Monitor] System running...
+⏱ Uptime: 120 seconds
+[Temp: 37.0 °C | Hum: 63.9 %] ✅ Bình thường.
+⏱ Uptime: 121 seconds
+⏱ Uptime: 122 seconds
+[Monitor] System running...
+[Temp: 36.9 °C | Hum: 64.2 %] ✅ Bình thường.
+⏱ Uptime: 123 seconds
+⏱ Uptime: 124 seconds
+[Temp: 36.7 °C | Hum: 64.6 %] ✅ Bình thường.
+⏱ Uptime: 125 seconds
+[Monitor] System running...
+⏱ Uptime: 126 seconds
+[Temp: 36.6 °C | Hum: 64.9 %] ✅ Bình thường.
+⏱ Uptime: 127 seconds
+⏱ Uptime: 128 seconds
+[Monitor] System running...
+[Temp: 36.4 °C | Hum: 65.3 %] ✅ Bình thường.
+⏱ Uptime: 129 seconds
+⏱ Uptime: 130 seconds
+[Temp: 36.3 °C | Hum: 65.6 %] ✅ Bình thường.
+⏱ Uptime: 131 seconds
+[Monitor] System running...
+⏱ Uptime: 132 seconds
+[Temp: 36.2 °C | Hum: 66.0 %] ✅ Bình thường.
+⏱ Uptime: 133 seconds
+⏱ Uptime: 134 seconds
+[Monitor] System running...
+[Temp: 36.0 °C | Hum: 66.3 %] ✅ Bình thường.
+⏱ Uptime: 135 seconds
+⏱ Uptime: 136 seconds
+[Temp: 35.9 °C | Hum: 66.7 %] ✅ Bình thường.
+⏱ Uptime: 137 seconds
+[Monitor] System running...
+⏱ Uptime: 138 seconds
+[Temp: 35.8 °C | Hum: 67.0 %] ✅ Bình thường.
+⏱ Uptime: 139 seconds
+⏱ Uptime: 140 seconds
+[Monitor] System running...
+[Temp: 35.6 °C | Hum: 67.4 %] ✅ Bình thường.
+⏱ Uptime: 141 seconds
+⏱ Uptime: 142 seconds
+[Temp: 35.5 °C | Hum: 67.7 %] ✅ Bình thường.
+⏱ Uptime: 143 seconds
+[Monitor] System running...
+⏱ Uptime: 144 seconds
+[Temp: 35.4 °C | Hum: 68.0 %] ✅ Bình thường.
+⏱ Uptime: 145 seconds
+⏱ Uptime: 146 seconds
+[Monitor] System running...
+[Temp: 35.3 °C | Hum: 68.3 %] ✅ Bình thường.
+⏱ Uptime: 147 seconds
+⏱ Uptime: 148 seconds
+[Temp: 35.2 °C | Hum: 68.7 %] ✅ Bình thường.
+⏱ Uptime: 149 seconds
+[Monitor] System running...
+⏱ Uptime: 150 seconds
